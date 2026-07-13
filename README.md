@@ -1,4 +1,4 @@
- # Reducing Readmissions: A Data Analytics Case Study for Improved Patient Care
+# Reducing Readmissions: A Data Analytics Case Study for Improved Patient Care
 
 An Excel-based case study analyzing hospital readmission patterns to help hospital administration 
 reduce unnecessary readmissions, improve patient care, and optimize resource allocation.
@@ -50,15 +50,15 @@ static output tables.
 ## 🖼️ Preview
 
 **Cover Sheet**
-![Cover](screenshots/1_cover.png)
+![Cover](1_cover.png)
 
 **Basic-Level Questions**
-![Basic](screenshots/2_basic.png)
+![Basic](2_basic.png)
 
 **Medium-Level Questions**
-![Medium](screenshots/3_medium.png)
+![Medium](3_medium.png)
 
 **Advanced-Level Questions**
-![Advanced](screenshots/4_advanced.png)
+![Advanced](4_advanced.png)
 
  
